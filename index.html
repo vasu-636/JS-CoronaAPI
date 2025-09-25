@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>India COVID-19 Tracker</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+    <div class="background-shapes"></div>
+
+    <header class="main-header">
+        <h1><i class="fa-solid fa-virus-covid"></i> India COVID-19 Tracker</h1>
+        <p>Latest statistics by state</p>
+    </header>
+
+    <main class="container">
+        <div class="selector-wrapper">
+            <label for="stateSelect">Select a State</label>
+            <div class="select-container">
+                <i class="fa-solid fa-map-location-dot"></i>
+                <select id="stateSelect" class="form-select" aria-label="Select a state">
+                    </select>
+            </div>
+        </div>
+
+        <div id="resultsContainer" class="results-container">
+            <div class="placeholder-text">
+                <p>Please select a state to view its data.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <p>Data sourced from the <a href="https://api.rootnet.in/" target="_blank" rel="noopener noreferrer">rootnet.in
+                API</a>.</p>
+    </footer>
+
+    <script src="./assets/js/script.js"></script>
+</body>
+
+</html>
